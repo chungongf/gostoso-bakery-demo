@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --espresso: #3a2418;
+  --amber: #d98a2b;
+  --cream: #fdf9f3;
+  --leaf: #2f6f4e;
+  --espresso-soft: #5a3b2a;
+  --cream-deep: #f3eadc;
+  --error: #9b3a2f;
+}
+
+@theme inline {
+  --color-espresso: var(--espresso);
+  --color-amber: var(--amber);
+  --color-cream: var(--cream);
+  --color-leaf: var(--leaf);
+  --color-espresso-soft: var(--espresso-soft);
+  --color-cream-deep: var(--cream-deep);
+  --color-error: var(--error);
+  --font-serif: var(--font-fraunces);
+  --font-sans: var(--font-jakarta);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--espresso);
+  font-family: var(--font-jakarta), "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--amber) 40%, white);
+  color: var(--espresso);
+}
+
+.tap-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.card-shadow {
+  box-shadow: 0 18px 40px -28px rgb(58 36 24 / 0.45);
+}
